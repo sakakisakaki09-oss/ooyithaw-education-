@@ -1,316 +1,318 @@
+
 <!DOCTYPE html>
 <html lang="my">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#090d1c">
-<meta name="description" content="Oo Yi Thaw Education — Learn smarter, grow brighter.">
-<title>Oo Yi Thaw Education | V5.0</title>
+<title>Oo Yi Thaw Education</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap');
-:root{--bg:#080c19;--panel:#10172a;--panel2:#151e35;--card:#111a2e;--text:#f4f7ff;--muted:#9aa8c4;--line:rgba(160,180,220,.13);--primary:#8b7cff;--cyan:#4dd8e8;--pink:#ff79b7;--green:#5ce0ae;--yellow:#ffd166;--shadow:0 18px 55px rgba(0,0,0,.25)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 10% 0%,#172044 0,transparent 34%),var(--bg);color:var(--text);font-family:"DM Sans","Noto Sans Myanmar",sans-serif;min-height:100vh}button,input,textarea,select{font:inherit}button{cursor:pointer}.app{display:grid;grid-template-columns:250px minmax(0,1fr);min-height:100vh}.sidebar{position:sticky;top:0;height:100vh;padding:25px 17px;background:rgba(9,14,29,.88);border-right:1px solid var(--line);backdrop-filter:blur(18px);display:flex;flex-direction:column;z-index:5}.brand{display:flex;align-items:center;gap:11px;padding:5px 8px 27px}.brand-mark{width:43px;height:43px;border-radius:14px;background:linear-gradient(135deg,var(--primary),var(--cyan));display:grid;place-items:center;color:#09101d;font-size:21px;font-weight:900;box-shadow:0 8px 25px #8174ff44}.brand strong{display:block;font-size:14px;letter-spacing:.2px}.brand small{color:var(--muted);font-size:10px}.nav-label{color:#6e7b98;font-size:10px;font-weight:800;letter-spacing:1.6px;padding:12px 12px 8px}.nav{display:grid;gap:5px}.nav button{border:0;background:transparent;color:var(--muted);padding:12px 13px;border-radius:12px;text-align:left;display:flex;gap:12px;align-items:center;font-size:13px;transition:.2s}.nav button:hover,.nav button.active{background:linear-gradient(100deg,#8174ff2a,#4dd8e812);color:var(--text)}.nav button.active{box-shadow:inset 3px 0 var(--primary)}.nav .ico{width:19px;text-align:center;font-size:16px}.side-bottom{margin-top:auto}.side-card{padding:15px;border:1px solid var(--line);background:linear-gradient(145deg,#1b2542,#11192d);border-radius:16px}.side-card b{font-size:12px}.side-card p{font-size:11px;color:var(--muted);line-height:1.6}.side-card button{width:100%;border:0;border-radius:10px;padding:9px;background:var(--primary);color:white;font-weight:700;font-size:11px}.main{min-width:0;padding:25px clamp(16px,3vw,42px) 55px;max-width:1600px;width:100%;margin:auto}.topbar{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:27px}.welcome small{color:var(--muted);font-size:12px}.welcome h1{font-size:clamp(21px,3vw,29px);margin:5px 0 0;letter-spacing:-.8px}.top-actions{display:flex;align-items:center;gap:9px}.search{position:relative}.search input{width:min(240px,36vw);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 13px 11px 36px;color:var(--text);outline:none;font-size:12px}.search span{position:absolute;left:12px;top:9px;color:var(--muted)}.icon-btn{width:39px;height:39px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--text)}.avatar{width:39px;height:39px;border-radius:13px;background:linear-gradient(135deg,#ff9bcb,#8174ff);display:grid;place-items:center;font-weight:900;color:#17152d}.page{display:none;animation:fade .25s ease}.page.active{display:block}@keyframes fade{from{opacity:.3;transform:translateY(5px)}to{opacity:1;transform:none}}.hero{position:relative;overflow:hidden;border:1px solid #8b7cff35;border-radius:24px;padding:clamp(23px,4vw,38px);background:linear-gradient(115deg,#25234e 0%,#182b4b 58%,#123647 100%);box-shadow:var(--shadow);margin-bottom:22px}.hero:after{content:"✦";position:absolute;right:7%;top:-42px;font-size:190px;color:#ffffff0c;transform:rotate(15deg)}.hero-content{position:relative;z-index:1;max-width:600px}.eyebrow{font-size:10px;letter-spacing:2px;color:#bcb4ff;font-weight:800}.hero h2{font-size:clamp(24px,4vw,37px);line-height:1.2;margin:12px 0}.hero p{color:#c2cbe0;font-size:13px;line-height:1.8;max-width:470px}.btn{border:0;border-radius:11px;padding:11px 16px;background:linear-gradient(110deg,var(--primary),#6d8cff);color:white;font-weight:800;font-size:12px;box-shadow:0 8px 20px #8174ff30}.btn.secondary{background:#ffffff12;border:1px solid #ffffff25;box-shadow:none}.btn.ghost{background:var(--panel2);border:1px solid var(--line);box-shadow:none;color:var(--text)}.hero .btn{margin-top:8px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:26px 0 13px}.section-head h3{margin:0;font-size:17px}.section-head p{margin:4px 0 0;color:var(--muted);font-size:11px}.text-btn{border:0;background:transparent;color:#aaa0ff;font-size:11px;font-weight:700}.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:24px}.stat,.card{background:linear-gradient(145deg,var(--panel),#0e1526);border:1px solid var(--line);border-radius:17px;padding:17px}.stat-top{display:flex;justify-content:space-between;color:var(--muted);font-size:11px}.stat-icon{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;background:#8b7cff20;color:#b8afff}.stat strong{display:block;font-size:25px;margin-top:10px}.stat small{color:var(--muted);font-size:10px}.subject-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.subject{padding:16px;border:1px solid var(--line);border-radius:16px;background:var(--panel);transition:.2s;cursor:pointer}.subject:hover{transform:translateY(-3px);border-color:#8b7cff88}.subject-icon{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font-size:21px;margin-bottom:13px}.subject h4{margin:0 0 5px;font-size:13px}.subject p{margin:0;color:var(--muted);font-size:10px}.progress{height:5px;border-radius:10px;background:#ffffff12;margin-top:13px;overflow:hidden}.progress span{display:block;height:100%;background:linear-gradient(90deg,var(--primary),var(--cyan));border-radius:10px}.two-col{display:grid;grid-template-columns:1.3fr .7fr;gap:14px}.lesson-row{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.lesson-row:last-child{border:0}.lesson-icon{width:38px;height:38px;border-radius:11px;background:#4dd8e81a;display:grid;place-items:center}.lesson-row div:nth-child(2){flex:1;min-width:0}.lesson-row b{display:block;font-size:12px}.lesson-row small{color:var(--muted);font-size:10px}.pill{font-size:9px;color:var(--green);background:#5ce0ae18;padding:5px 8px;border-radius:20px}.streak{text-align:center;padding:21px}.streak .flame{font-size:37px}.streak strong{display:block;font-size:30px;margin:6px}.streak p{color:var(--muted);font-size:11px}.page-title{margin:8px 0 5px;font-size:25px}.page-sub{color:var(--muted);font-size:12px;margin:0 0 20px}.toolbar{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:16px}.field{background:var(--panel);border:1px solid var(--line);border-radius:10px;color:var(--text);padding:10px 12px;outline:none;font-size:12px;min-width:0}.lesson-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.lesson-card{padding:17px;background:var(--panel);border:1px solid var(--line);border-radius:15px}.lesson-card h4{margin:9px 0 6px;font-size:14px}.lesson-card p{color:var(--muted);font-size:11px;line-height:1.7}.lesson-card .meta{font-size:10px;color:#b4aaff}.lesson-view{max-width:850px}.lesson-body{line-height:1.9;color:#d3dbee;font-size:13px}.lesson-body h3{color:var(--text);font-size:17px;margin-top:22px}.lesson-body .concept{padding:15px;border-radius:12px;background:#8b7cff16;border:1px solid #8b7cff30;margin:15px 0}.quiz-layout{display:grid;grid-template-columns:1fr 280px;gap:14px}.quiz-question{font-size:18px;line-height:1.6;margin:15px 0 20px}.option{display:block;width:100%;text-align:left;padding:13px;margin:8px 0;border-radius:12px;border:1px solid var(--line);background:var(--panel2);color:var(--text);font-size:12px}.option:hover{border-color:var(--primary)}.option.correct{border-color:var(--green);background:#5ce0ae18}.option.wrong{border-color:var(--pink);background:#ff79b718}.feedback{min-height:22px;color:var(--muted);font-size:12px;margin:12px 0}.quiz-side p{font-size:11px;color:var(--muted);line-height:1.7}.note-grid{display:grid;grid-template-columns:340px 1fr;gap:14px}.note-list{display:grid;gap:8px;align-content:start}.note-item{padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--panel);cursor:pointer}.note-item b{font-size:12px;display:block}.note-item small{font-size:10px;color:var(--muted)}.note-editor textarea{width:100%;min-height:230px;resize:vertical;line-height:1.7}.chat-box{height:420px;display:flex;flex-direction:column}.chat-messages{flex:1;overflow:auto;display:flex;flex-direction:column;gap:10px;padding:5px}.bubble{max-width:85%;padding:12px 14px;border-radius:14px;background:var(--panel2);font-size:12px;line-height:1.7}.bubble.user{align-self:flex-end;background:#7165d8}.chat-form{display:flex;gap:8px;padding-top:12px}.chat-form input{flex:1}.profile-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.empty{padding:25px;text-align:center;color:var(--muted);font-size:12px}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);background:#202b45;border:1px solid var(--line);color:white;padding:11px 17px;border-radius:12px;font-size:12px;opacity:0;pointer-events:none;transition:.25s;z-index:20}.toast.show{opacity:1;transform:translate(-50%,0)}.mobile-nav{display:none}.light{--bg:#f2f5ff;--panel:#fff;--panel2:#f1f3ff;--card:#fff;--text:#1b2340;--muted:#697493;--line:rgba(40,55,100,.13);background:radial-gradient(circle at 10% 0%,#e3e6ff 0,transparent 35%),var(--bg)}.light .sidebar{background:#ffffffdf}.light .hero{color:white}.light .lesson-body{color:#3f4964}
-@media(max-width:900px){.app{grid-template-columns:205px minmax(0,1fr)}.subject-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.two-col{grid-template-columns:1fr}.quiz-layout{grid-template-columns:1fr}.quiz-side{display:none}}
-@media(max-width:650px){.app{display:block}.sidebar{display:none}.main{padding:17px 14px 90px}.topbar{margin-bottom:18px}.welcome h1{font-size:21px}.search input{width:40vw}.top-actions{gap:6px}.icon-btn{width:35px;height:35px}.avatar{width:35px;height:35px}.hero{border-radius:19px}.stats{gap:8px}.stat{padding:13px}.stat strong{font-size:21px}.subject-grid{gap:8px}.subject{padding:13px}.lesson-grid{grid-template-columns:1fr}.note-grid{grid-template-columns:1fr}.note-list{grid-template-columns:repeat(2,minmax(0,1fr))}.profile-grid{grid-template-columns:1fr}.mobile-nav{position:fixed;display:flex;bottom:0;left:0;right:0;z-index:10;justify-content:space-around;padding:8px 4px calc(8px + env(safe-area-inset-bottom));background:#0b1122ee;border-top:1px solid var(--line);backdrop-filter:blur(15px)}.mobile-nav button{border:0;background:transparent;color:#8996b3;font-size:9px;display:grid;gap:4px;justify-items:center;min-width:48px}.mobile-nav button span{font-size:17px}.mobile-nav button.active{color:#b6adff}.section-head{margin-top:21px}.quiz-question{font-size:16px}}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#090d1c;--panel:#111a30;--panel2:#17223b;--text:#f4f7ff;--muted:#9ba9c4;--line:#263450;--primary:#7868ff;--cyan:#39d5e6;--green:#39d99b}
+body{font-family:Arial,sans-serif;background:var(--bg);color:var(--text);min-height:100vh}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+.app{display:flex;min-height:100vh}
+.sidebar{width:235px;background:#0d1426;border-right:1px solid var(--line);padding:24px 16px;position:fixed;inset:0 auto 0 0;z-index:5}
+.brand{font-size:19px;font-weight:800;margin:0 0 32px;color:white}
+.brand span{color:var(--cyan)}
+.nav-title{font-size:11px;color:var(--muted);margin:20px 10px 10px}
+.nav button{width:100%;border:0;background:transparent;color:var(--muted);text-align:left;padding:13px 12px;border-radius:12px;margin:3px 0}
+.nav button:hover,.nav button.active{background:#20294a;color:white}
+.main{margin-left:235px;width:calc(100% - 235px);padding:25px 30px}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:25px}
+.topbar h1{font-size:25px}
+.topbar p{font-size:13px;color:var(--muted);margin-top:5px}
+.actions{display:flex;gap:8px}
+.btn{border:0;background:var(--primary);color:white;padding:11px 16px;border-radius:10px;font-weight:700}
+.btn.secondary{background:var(--panel2);border:1px solid var(--line)}
+.page{display:none}
+.page.active{display:block}
+.hero{padding:28px;border-radius:20px;background:linear-gradient(120deg,#332a83,#17647b);margin-bottom:25px}
+.hero small{color:#d5e7ff}
+.hero h2{font-size:27px;margin:12px 0}
+.hero p{color:#e0eaff;line-height:1.6;margin-bottom:17px}
+.section-head{display:flex;justify-content:space-between;align-items:center;margin:22px 0 14px}
+.section-head h3{font-size:19px}
+.section-head p{font-size:12px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin:18px 0}
+.stat,.card{background:var(--panel);border:1px solid var(--line);padding:17px;border-radius:15px}
+.stat small{color:var(--muted);display:block;margin-bottom:9px}
+.stat strong{font-size:22px}
+.subject-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.subject{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:18px;text-align:left;color:var(--text);transition:.2s}
+.subject:hover{transform:translateY(-3px);border-color:var(--primary)}
+.subject-icon{font-size:27px;margin-bottom:12px}
+.subject h4{font-size:16px;margin-bottom:7px}
+.subject p{font-size:12px;color:var(--muted);line-height:1.5}
+.progress{height:5px;background:#28334d;border-radius:8px;margin-top:13px;overflow:hidden}
+.progress span{display:block;height:100%;background:var(--cyan);width:0}
+.lesson-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+.lesson-card{background:var(--panel);border:1px solid var(--line);padding:18px;border-radius:14px}
+.lesson-card h3{margin-bottom:8px}
+.lesson-card p{color:var(--muted);font-size:13px;line-height:1.6}
+.field{width:100%;padding:13px;background:var(--panel);border:1px solid var(--line);border-radius:10px;color:var(--text);margin:8px 0}
+textarea.field{min-height:150px;resize:vertical}
+.page-title{font-size:23px;margin-bottom:8px}
+.page-sub{color:var(--muted);margin-bottom:20px;line-height:1.6}
+.option{display:block;width:100%;text-align:left;background:var(--panel2);color:var(--text);border:1px solid var(--line);padding:13px;border-radius:10px;margin:9px 0}
+.option.correct{border-color:var(--green);background:#123b35}
+.option.wrong{border-color:#ff687e;background:#482331}
+.mobile-nav{display:none}
+.toast{position:fixed;bottom:25px;right:25px;background:#26345a;padding:13px 18px;border-radius:12px;display:none;z-index:20}
+.toast.show{display:block}
+body.light{--bg:#eef2fb;--panel:#fff;--panel2:#e6ebf7;--text:#17213a;--muted:#596984;--line:#d5deef}
+body.light .sidebar{background:#fff}
+body.light .brand{color:#17213a}
+@media(max-width:850px){
+.sidebar{width:190px}.main{margin-left:190px;width:calc(100% - 190px);padding:20px}
+.subject-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:600px){
+.sidebar{display:none}.main{margin:0;width:100%;padding:17px 14px 85px}
+.topbar h1{font-size:20px}.topbar p{font-size:11px}
+.hero{padding:22px}.hero h2{font-size:22px}
+.stats{grid-template-columns:repeat(3,1fr);gap:7px}
+.stat{padding:11px}.stat strong{font-size:17px}.stat small{font-size:10px}
+.subject-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.subject{padding:14px}.lesson-grid{grid-template-columns:1fr}
+.mobile-nav{display:flex;position:fixed;bottom:0;left:0;right:0;background:#101a30;border-top:1px solid var(--line);justify-content:space-around;padding:9px 3px;z-index:10}
+.mobile-nav button{background:transparent;border:0;color:#aab6d0;font-size:11px;padding:7px}
+.mobile-nav button.active{color:#8e83ff}
+}
 </style>
 </head>
 <body>
 <div class="app">
 <aside class="sidebar">
- <div class="brand"><div class="brand-mark">O</div><div><strong>OO YI THAW</strong><small>EDUCATION · V5.0</small></div></div>
- <div class="nav-label">LEARNING SPACE</div>
- <nav class="nav" id="sideNav">
-  <button class="active" data-page="home"><span class="ico">⌂</span>Dashboard</button>
-  <button data-page="subjects"><span class="ico">▦</span>Subjects</button>
-  <button data-page="lessons"><span class="ico">▤</span>Learning Center</button>
-  <button data-page="quiz"><span class="ico">✎</span>Quiz & Exam</button>
-  <button data-page="notes"><span class="ico">▧</span>My Notes</button>
-  <button data-page="tutor"><span class="ico">✧</span>AI Tutor</button>
-  <button data-page="profile"><span class="ico">◉</span>My Progress</button>
- </nav>
- <div class="side-bottom"><div class="side-card"><b>Keep learning ✦</b><p>Small steps every day lead to big achievements.</p><button onclick="navigate('lessons')">Continue learning</button></div></div>
+  <div class="brand">OO YI THAW <span>EDU</span></div>
+  <div class="nav-title">MAIN MENU</div>
+  <nav class="nav">
+    <button class="active" data-page="dashboard"> Dashboard</button>
+    <button data-page="subjects"> Explore Subjects</button>
+    <button data-page="quiz"> Quiz Center</button>
+    <button data-page="notes"> My Notes</button>
+    <button data-page="about"> About</button>
+  </nav>
+  <div class="nav-title">PREFERENCES</div>
+  <nav class="nav">
+    <button id="themeBtn"> Dark / Light Mode</button>
+  </nav>
 </aside>
-<main class="main">
-<header class="topbar"><div class="welcome"><small id="todayLabel">YOUR LEARNING SPACE</small><h1 id="pageHeading">Welcome back, Learner 👋</h1></div><div class="top-actions"><label class="search"><span>⌕</span><input id="globalSearch" placeholder="Search lessons..." onkeydown="if(event.key==='Enter')searchLessons()"></label><button class="icon-btn" onclick="toggleTheme()" title="Toggle theme">☼</button><div class="avatar">O</div></div></header>
 
-<section class="page active" id="page-home">
- <div class="hero"><div class="hero-content"><div class="eyebrow">✦ YOUR FUTURE STARTS HERE</div><h2>Learn smarter.<br>Grow brighter.</h2><p>Welcome to your personal learning space. Explore subjects, practice with quizzes, and build a learning habit one day at a time.</p><button class="btn" onclick="navigate('lessons')">Explore lessons&nbsp; →</button> <button class="btn secondary" onclick="navigate('quiz')">Take a quiz</button></div></div>
- <div class="stats">
-  <div class="stat"><div class="stat-top">Lessons completed <span class="stat-icon">✓</span></div><strong id="statLessons">0</strong><small>Keep moving forward</small></div>
-  <div class="stat"><div class="stat-top">Quiz attempts <span class="stat-icon">✎</span></div><strong id="statQuizzes">0</strong><small>Every try helps you grow</small></div>
-  <div class="stat"><div class="stat-top">Notes saved <span class="stat-icon">▤</span></div><strong id="statNotes">0</strong><small>Your personal knowledge bank</small></div>
-  <div class="stat"><div class="stat-top">Subjects <span class="stat-icon">▦</span></div><strong>6</strong><small>Explore all six subjects</small></div>
- </div>
- <div class="section-head"><div><h3>Explore subjects</h3><p>Choose a subject to start learning</p></div><button class="text-btn" onclick="navigate('subjects')">View all →</button></div>
- <div class="subject-grid" id="homeSubjects"></div>
- <div class="two-col"><div><div class="section-head"><div><h3>Continue learning</h3><p>Pick up where you left off</p></div></div><div class="card" id="continueList"></div></div><div><div class="section-head"><div><h3>Your learning habit</h3><p>Consistency is your superpower</p></div></div><div class="card streak"><div class="flame">🔥</div><strong id="streakDays">1 day</strong><p>Keep a steady study routine.<br>Your progress is saved on this device.</p></div></div></div>
+<main class="main">
+<header class="topbar">
+  <div>
+    <h1 id="headerTitle">Dashboard</h1>
+    <p>Learn something new every day.</p>
+  </div>
+  <div class="actions">
+    <button class="btn secondary" id="topTheme"></button>
+  </div>
+</header>
+
+<section class="page active" id="dashboard">
+  <div class="hero">
+    <small>WELCOME TO YOUR LEARNING SPACE</small>
+    <h2>Learn Today. Lead Tomorrow.</h2>
+    <p>အသိပညာအသစ္ေတြကို ေန႕စဥ္ေလ့လာၿပီး မိမိရဲ႕အနာဂတ္ကို တည္ေဆာက္လိုက္ပါ။</p>
+    <button class="btn" onclick="showPage('subjects')">Explore Subjects </button>
+  </div>
+  <div class="stats">
+    <div class="stat"><small>Subjects</small><strong>06</strong></div>
+    <div class="stat"><small>Quizzes</small><strong id="quizCount">00</strong></div>
+    <div class="stat"><small>Notes</small><strong id="noteCount">00</strong></div>
+  </div>
+  <div class="section-head"><h3>Explore Subjects</h3><button class="btn secondary" onclick="showPage('subjects')">View All</button></div>
+  <div class="subject-grid" id="homeSubjects"></div>
 </section>
 
-<section class="page" id="page-subjects"><h2 class="page-title">All Subjects</h2><p class="page-sub">Six subjects. Endless things to discover.</p><div class="subject-grid" id="allSubjects"></div></section>
-<section class="page" id="page-lessons"><h2 class="page-title">Learning Center</h2><p class="page-sub">Explore short lessons and mark them complete as you learn.</p><div class="toolbar"><select class="field" id="subjectFilter" onchange="renderLessons()"><option value="all">All subjects</option></select><input class="field" id="lessonSearch" placeholder="Find a lesson..." oninput="renderLessons()"></div><div class="lesson-grid" id="lessonGrid"></div></section>
-<section class="page" id="page-lesson"><button class="btn ghost" onclick="navigate('lessons')">← Back to lessons</button><div class="lesson-view card" style="margin-top:14px"><div class="meta" id="lessonSubject"></div><h2 id="lessonTitle"></h2><div class="lesson-body" id="lessonBody"></div><button class="btn" id="completeLessonBtn" onclick="completeCurrentLesson()">Mark as completed ✓</button></div></section>
-<section class="page" id="page-quiz"><h2 class="page-title">Quiz & Exam</h2><p class="page-sub">Practice what you have learned. Your result is saved on this device.</p><div class="quiz-layout"><div class="card" id="quizMain"><div class="eyebrow">QUICK PRACTICE</div><h3 id="quizProgress">Question 1 of 5</h3><div class="progress"><span id="quizBar" style="width:20%"></span></div><div class="quiz-question" id="quizQuestion"></div><div id="quizOptions"></div><div class="feedback" id="quizFeedback"></div><button class="btn" id="quizNext" onclick="nextQuestion()" disabled>Next question →</button></div><div class="card quiz-side"><h3>Quiz overview</h3><p>Answer each question and check your understanding. You can retry whenever you like.</p><div class="progress"><span id="quizSideBar" style="width:0%"></span></div><p id="quizSideText">Your quiz progress will appear here.</p><button class="btn ghost" onclick="startQuiz()">Restart quiz</button></div></div></section>
-<section class="page" id="page-notes"><h2 class="page-title">My Notes</h2><p class="page-sub">Write down ideas, reminders, and what you discover.</p><div class="note-grid"><div class="card"><h3 style="margin-top:0">Create a note</h3><input class="field" id="noteTitle" placeholder="Note title..." style="width:100%;margin-bottom:9px"><textarea class="field" id="noteContent" placeholder="Write your learning notes here..." style="width:100%;min-height:155px;resize:vertical"></textarea><button class="btn" onclick="saveNote()">Save note</button></div><div><input class="field" id="noteSearch" placeholder="Search saved notes..." oninput="renderNotes()" style="width:100%;margin-bottom:10px"><div class="note-list" id="noteList"></div></div></div></section>
-<section class="page" id="page-tutor"><h2 class="page-title">AI Learning Tutor</h2><p class="page-sub">A study assistant interface for asking questions and organizing your learning.</p><div class="card chat-box"><div class="chat-messages" id="chatMessages"><div class="bubble">မင်္ဂလာပါ။ ဒီနေရာမှာ သင်ခန်းစာနဲ့ပတ်သက်တဲ့ မေးခွန်းတွေ ရေးနိုင်ပါတယ်။ လက်ရှိက Demo mode ဖြစ်ပြီး တကယ့် AI အဖြေထုတ်ပေးဖို့ secure backend နဲ့ AI API ချိတ်ဆက်ဖို့ လိုအပ်ပါတယ်။</div></div><form class="chat-form" onsubmit="sendChat(event)"><input class="field" id="chatInput" placeholder="Ask a study question..." autocomplete="off"><button class="btn">Send</button></form></div><p class="page-sub" style="margin-top:10px">Privacy tip: Do not enter passwords or private personal information.</p></section>
-<section class="page" id="page-profile"><h2 class="page-title">My Progress</h2><p class="page-sub">A simple overview of your learning activity.</p><div class="stats"><div class="stat"><div class="stat-top">Completed lessons</div><strong id="profileLessons">0</strong></div><div class="stat"><div class="stat-top">Quiz attempts</div><strong id="profileQuizzes">0</strong></div><div class="stat"><div class="stat-top">Best quiz score</div><strong id="profileBest">0%</strong></div><div class="stat"><div class="stat-top">Saved notes</div><strong id="profileNotes">0</strong></div></div><div class="profile-grid"><div class="card"><h3>Subject progress</h3><div id="subjectProgress"></div></div><div class="card"><h3>Data & settings</h3><p class="page-sub">Your progress and notes are stored in this browser on this device.</p><button class="btn" onclick="exportData()">Export my data ↓</button> <button class="btn ghost" onclick="document.getElementById('importFile').click()">Import data ↑</button><input type="file" id="importFile" accept="application/json" hidden onchange="importData(event)"><p style="font-size:10px;color:var(--muted);line-height:1.7;margin-top:13px">This prototype does not include account login or cloud synchronization. Export a backup before clearing browser data.</p></div></div></section>
+<section class="page" id="subjects">
+  <h2 class="page-title">Explore Subjects</h2>
+  <p class="page-sub">မိမိေလ့လာလိုေသာ ဘာသာရပ္ကို ေ႐ြးခ်ယ္ပါ။</p>
+  <input class="field" id="subjectSearch" placeholder=" Search subjects..." oninput="renderSubjects()">
+  <div class="subject-grid" id="allSubjects"></div>
+</section>
+
+<section class="page" id="subjectDetail">
+  <button class="btn secondary" onclick="showPage('subjects')"> Back to Subjects</button>
+  <h2 class="page-title" id="detailTitle" style="margin-top:20px"></h2>
+  <p class="page-sub" id="detailDescription"></p>
+  <div class="lesson-grid" id="lessonList"></div>
+</section>
+
+<section class="page" id="quiz">
+  <h2 class="page-title">Quiz Center </h2>
+  <p class="page-sub">မိမိရဲ႕ ဗဟုသုတကို စမ္းသပ္ၾကည့္ပါ။</p>
+  <div class="card" id="quizBox">
+    <h3 id="question">Ready to test your knowledge?</h3>
+    <div id="answers"></div>
+    <p id="quizFeedback" style="margin-top:12px;color:var(--muted)"></p>
+    <button class="btn" id="nextQuiz" style="margin-top:15px">Start Quiz</button>
+  </div>
+</section>
+
+<section class="page" id="notes">
+  <h2 class="page-title">My Notes </h2>
+  <p class="page-sub">သင္ယူထားတာေတြကို မွတ္စုေရးသားသိမ္းဆည္းပါ။</p>
+  <input class="field" id="noteTitle" placeholder="Note title">
+  <textarea class="field" id="noteContent" placeholder="Write your notes here..."></textarea>
+  <button class="btn" id="saveNote">Save Note</button>
+  <div class="section-head"><h3>Saved Notes</h3></div>
+  <div class="lesson-grid" id="notesList"></div>
+</section>
+
+<section class="page" id="about">
+  <h2 class="page-title">About Oo Yi Thaw Education</h2>
+  <p class="page-sub">A learning platform designed to make education simple, clear and enjoyable.</p>
+  <div class="card">
+    <h3>Our Mission</h3>
+    <p style="color:var(--muted);line-height:1.8;margin-top:10px">ပညာေရးကို လူတိုင္းလြယ္ကူစြာ ေလ့လာနိုင္ေစရန္ႏွင့္ ေက်ာင္းသားမ်ားအတြက္ အသုံးဝင္ေသာ သင္ယူမႈအေတြ႕အႀကဳံကို ဖန္တီးေပးရန္ ျဖစ္ပါသည္။</p>
+  </div>
+  <div class="card" style="margin-top:15px">
+    <h3>Features</h3>
+    <p style="color:var(--muted);line-height:2;margin-top:10px"> Six Subjects<br> Interactive Quiz<br> Personal Notes<br> Dark and Light Mode<br> Subject Search</p>
+  </div>
+</section>
 </main>
 </div>
-<nav class="mobile-nav" id="mobileNav"><button class="active" data-page="home"><span>⌂</span>Home</button><button data-page="subjects"><span>▦</span>Subjects</button><button data-page="lessons"><span>▤</span>Lessons</button><button data-page="quiz"><span>✎</span>Quiz</button><button data-page="profile"><span>◉</span>Progress</button></nav>
+
+<nav class="mobile-nav">
+  <button class="active" data-page="dashboard"><br>Home</button>
+  <button data-page="subjects"><br>Subjects</button>
+  <button data-page="quiz"><br>Quiz</button>
+  <button data-page="notes"><br>Notes</button>
+  <button data-page="about"><br>About</button>
+</nav>
 <div class="toast" id="toast"></div>
+
 <script>
 const subjects=[
- {id:'english',name:'English',my:'အင်္ဂလိပ်စာ',icon:'📘',color:'#8174ff',desc:'Build vocabulary, grammar, and communication skills.'},
- {id:'chemistry',name:'Chemistry',my:'ဓာတုဗေဒ',icon:'🧪',color:'#4dd8e8',desc:'Discover matter, elements, and chemical changes.'},
- {id:'physics',name:'Physics',my:'ရူပဗေဒ',icon:'⚛️',color:'#ffb86b',desc:'Understand forces, energy, motion, and the universe.'},
- {id:'math',name:'Mathematics',my:'သင်္ချာ',icon:'📐',color:'#ff79b7',desc:'Practice numbers, patterns, and problem solving.'},
- {id:'biology',name:'Biology',my:'ဇီဝဗေဒ',icon:'🌿',color:'#5ce0ae',desc:'Explore living things and the natural world.'},
- {id:'myanmar',name:'Myanmar',my:'မြန်မာစာ',icon:'📖',color:'#ffd166',desc:'Improve reading, writing, and language knowledge.'}
+ {id:"english",name:"English",icon:"",desc:"Grammar, vocabulary and communication skills.",lessons:["Basic Grammar","Parts of Speech","Tenses","Vocabulary","Reading Skills"]},
+ {id:"chemistry",name:"Chemistry",icon:"",desc:"Explore matter, elements and chemical reactions.",lessons:["Introduction to Chemistry","Atoms and Molecules","Elements and Compounds","Chemical Reactions","Acids and Bases"]},
+ {id:"physics",name:"Physics",icon:"",desc:"Understand energy, motion, force and the universe.",lessons:["Introduction to Physics","Force and Motion","Energy","Light","Electricity"]},
+ {id:"math",name:"Mathematics",icon:"",desc:"Build logical thinking and problem-solving skills.",lessons:["Numbers","Algebra","Geometry","Fractions","Statistics"]},
+ {id:"biology",name:"Biology",icon:"",desc:"Discover living things and the natural world.",lessons:["Introduction to Biology","Cells","Human Body","Plants","Ecosystems"]},
+ {id:"myanmar",name:"Myanmar",icon:"",desc:"ျမန္မာစာ၊ သဒ္ဒါနှင့် စာေပမ်ားကို ေလ့လာပါ။",lessons:["မြန်မာသဒ္ဒါ","စကားေျပ","ကဗ်ာ","စာစီစာကုံး","ေဝါဟာရ"]}
 ];
 
-const lessons=[
- {id:'e1',s:'english',title:'Parts of Speech',time:'8 min',desc:'Learn the main word classes used in English.',body:'<p>Words in English are grouped into different classes according to the work they do in a sentence. These groups are called parts of speech.</p><h3>Eight common parts of speech</h3><ul><li><b>Noun:</b> names a person, place, thing, or idea. Example: teacher, school, book.</li><li><b>Pronoun:</b> replaces a noun. Example: he, she, they.</li><li><b>Verb:</b> expresses an action or state. Example: read, write, is.</li><li><b>Adjective:</b> describes a noun. Example: bright, kind, tall.</li><li><b>Adverb:</b> describes a verb, adjective, or another adverb. Example: quickly.</li><li><b>Preposition:</b> shows a relationship. Example: in, on, under.</li><li><b>Conjunction:</b> connects words or clauses. Example: and, but, because.</li><li><b>Interjection:</b> expresses sudden feeling. Example: Wow!</li></ul><div class="concept"><b>Remember:</b> A word's role depends on how it is used in a sentence.</div>'},
- {id:'e2',s:'english',title:'Simple Present Tense',time:'7 min',desc:'Talk about habits, routines, and facts.',body:'<p>We use the simple present tense for habits, routines, and facts that are generally true.</p><h3>Form</h3><p><b>I / You / We / They + base verb</b><br>Example: They play football.</p><p><b>He / She / It + verb-s or -es</b><br>Example: She reads every day.</p><div class="concept">For questions, use <b>do</b> or <b>does</b>: Do you study? Does he work?</div>'},
- {id:'c1',s:'chemistry',title:'States of Matter',time:'8 min',desc:'Understand solids, liquids, and gases.',body:'<p>Matter is anything that has mass and takes up space. Common states of matter include solid, liquid, and gas.</p><h3>Three common states</h3><ul><li><b>Solid:</b> keeps its shape and volume. Example: ice.</li><li><b>Liquid:</b> keeps its volume but takes the shape of its container. Example: water.</li><li><b>Gas:</b> spreads out to fill its container. Example: water vapour.</li></ul><div class="concept">Heating or cooling can change a substance from one state to another.</div>'},
- {id:'c2',s:'chemistry',title:'Elements and Compounds',time:'9 min',desc:'Explore atoms, elements, and compounds.',body:'<p>An element is a pure substance made of one type of atom. A compound contains two or more different elements chemically joined in a fixed ratio.</p><h3>Examples</h3><p>Oxygen is an element. Water (H₂O) is a compound made from hydrogen and oxygen.</p><div class="concept">A chemical symbol is a short way to represent an element, such as O for oxygen and Fe for iron.</div>'},
- {id:'p1',s:'physics',title:'Force and Motion',time:'8 min',desc:'Explore pushes, pulls, and movement.',body:'<p>A force is a push or pull that can change an object's motion or shape.</p><h3>Balanced and unbalanced forces</h3><p>Balanced forces do not change an object's motion. Unbalanced forces can cause an object to speed up, slow down, or change direction.</p><div class="concept">A force is measured in newtons (N).</div>'},
- {id:'p2',s:'physics',title:'Forms of Energy',time:'7 min',desc:'Discover different types of energy.',body:'<p>Energy is the ability to cause change or do work. It appears in many forms.</p><ul><li>Kinetic energy — energy of motion.</li><li>Potential energy — stored energy due to position or condition.</li><li>Thermal energy — related to the motion of particles.</li><li>Light and sound energy — energy transferred by waves.</li></ul><div class="concept">Energy can be transferred and transformed from one form to another.</div>'},
- {id:'m1',s:'math',title:'Fractions Basics',time:'8 min',desc:'Understand numerators and denominators.',body:'<p>A fraction represents part of a whole. It has a numerator on top and a denominator on the bottom.</p><h3>Example</h3><p>In ¾, the numerator is 3 and the denominator is 4. It means three out of four equal parts.</p><div class="concept">To add fractions with the same denominator, add the numerators and keep the denominator: ¹⁄₄ + ²⁄₄ = ³⁄₄.</div>'},
- {id:'m2',s:'math',title:'Area of Shapes',time:'7 min',desc:'Learn basic area formulas.',body:'<p>Area measures the surface inside a 2D shape. It is written in square units.</p><ul><li>Rectangle: length × width.</li><li>Square: side × side.</li><li>Triangle: ½ × base × height.</li></ul><div class="concept">Always write the correct square unit, such as cm² or m².</div>'},
- {id:'b1',s:'biology',title:'The Cell',time:'9 min',desc:'Meet the basic unit of living things.',body:'<p>The cell is the basic structural and functional unit of living organisms. Some organisms have one cell, while others have many.</p><h3>Important cell parts</h3><ul><li>Cell membrane — controls what enters and leaves.</li><li>Cytoplasm — where many cell activities happen.</li><li>Nucleus — contains genetic information and helps control cell activities.</li></ul><div class="concept">Plant cells also commonly have a cell wall, chloroplasts, and a large central vacuole.</div>'},
- {id:'b2',s:'biology',title:'Plant Photosynthesis',time:'8 min',desc:'How plants make their own food.',body:'<p>Photosynthesis is the process by which green plants use light energy to make glucose from carbon dioxide and water. Oxygen is released.</p><h3>What plants need</h3><p>Light, water, carbon dioxide, and chlorophyll are important for photosynthesis.</p><div class="concept">Photosynthesis helps bring energy into many food chains.</div>'},
- {id:'y1',s:'myanmar',title:'မြန်မာစာ — စကားလုံးနှင့် ဝါကျ',time:'8 min',desc:'စကားလုံးများကို ဝါကျအဖြစ် ဖွဲ့စည်းလေ့လာရန်။',body:'<p>စကားလုံးများကို သင့်လျော်စွာ စီစဉ်ပေါင်းစပ်ခြင်းဖြင့် အဓိပ္ပာယ်ပြည့်စုံသော ဝါကျတစ်ကြောင်းကို ဖွဲ့စည်းနိုင်သည်။</p><h3>ဝါကျဖွဲ့စည်းရာတွင်</h3><ul><li>အကြောင်းအရာနှင့် ကိုက်ညီသော စကားလုံးများကို ရွေးချယ်ပါ။</li><li>စကားလုံးအစီအစဉ်ကို မှန်ကန်စွာ ထားပါ။</li><li>ဝါကျအဆုံးတွင် သင့်လျော်သော ပုဒ်ဖြတ်ပုဒ်ရပ်ကို သုံးပါ။</li></ul><div class="concept">လေ့ကျင့်ခန်း — မိမိနေ့စဉ်လုပ်ဆောင်ချက်တစ်ခုအကြောင်း ဝါကျ ၃ ကြောင်း ရေးကြည့်ပါ။</div>'},
- {id:'y2',s:'myanmar',title:'မြန်မာစာ — စာဖတ်နားလည်မှု',time:'7 min',desc:'စာပိုဒ်တစ်ပိုဒ်၏ အဓိကအကြောင်းအရာကို ရှာဖွေခြင်း။',body:'<p>စာဖတ်နားလည်မှုဆိုသည်မှာ ဖတ်ရှုထားသော စာသား၏ အဓိပ္ပာယ်၊ အဓိကအချက်နှင့် အသေးစိတ်အချက်များကို နားလည်နိုင်ခြင်းဖြစ်သည်။</p><h3>လေ့လာနည်း</h3><ul><li>စာပိုဒ်ကို အစမှအဆုံး ဖတ်ပါ။</li><li>အဓိကအကြောင်းအရာကို ဖော်ပြသော ဝါကျကို ရှာပါ။</li><li>မသိသော စကားလုံးများ၏ အဓိပ္ပာယ်ကို ဆက်စပ်အကြောင်းအရာမှ ခန့်မှန်းပါ။</li></ul><div class="concept">ဖတ်ပြီးနောက် ကိုယ့်စကားဖြင့် အကျဉ်းချုပ်ရေးကြည့်ပါ။</div>'}
-];
-
-const questions=[
- {q:'Which word is a noun?',o:['Quickly','Happiness','Beautiful','Run'],a:1,e:'Happiness is a noun because it names a feeling or idea.'},
- {q:'What is the chemical formula for water?',o:['CO₂','O₂','H₂O','NaCl'],a:2,e:'Water is made from hydrogen and oxygen: H₂O.'},
- {q:'What is the SI unit of force?',o:['Joule','Watt','Newton','Metre'],a:2,e:'Force is measured in newtons (N).'},
- {q:'What is ¾ + ¼?',o:['½','1','¾','2'],a:1,e:'Three quarters plus one quarter equals four quarters, or 1.'},
- {q:'Which part of a plant cell contains chlorophyll?',o:['Nucleus','Cell wall','Chloroplast','Membrane'],a:2,e:'Chloroplasts contain chlorophyll, which absorbs light for photosynthesis.'}
-];
-
-const KEY='oyt_v5_data';
-let data=loadData(),currentLesson=null,qIndex=0,qScore=0,qAnswered=false;
-
-function loadData(){
- try{return JSON.parse(localStorage.getItem(KEY))||{completed:[],notes:[],quizzes:[],best:0,theme:'dark'}}
- catch(e){return{completed:[],notes:[],quizzes:[],best:0,theme:'dark'}}
+function showToast(message){
+ const t=document.getElementById("toast");
+ t.textContent=message;t.classList.add("show");
+ setTimeout(()=>t.classList.remove("show"),2200);
 }
-function saveData(){localStorage.setItem(KEY,JSON.stringify(data));updateStats()}
-function toast(msg){
- let t=document.getElementById('toast');
- t.textContent=msg;t.classList.add('show');
- setTimeout(()=>t.classList.remove('show'),2200);
+function showPage(id){
+ document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));
+ const page=document.getElementById(id);
+ if(page)page.classList.add("active");
+ document.querySelectorAll("[data-page]").forEach(b=>b.classList.toggle("active",b.dataset.page===id));
+ const titles={dashboard:"Dashboard",subjects:"Explore Subjects",quiz:"Quiz Center",notes:"My Notes",about:"About",subjectDetail:"Subject Lessons"};
+ document.getElementById("headerTitle").textContent=titles[id]||"Oo Yi Thaw Education";
+ window.scrollTo(0,0);
 }
-function navigate(page){
- document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
- let el=document.getElementById('page-'+page);
- if(el)el.classList.add('active');
- document.querySelectorAll('[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===page));
- let names={home:'Welcome back, Learner 👋',subjects:'Explore your subjects',lessons:'Your Learning Center',quiz:'Challenge yourself',notes:'Your personal notebook',tutor:'Meet your study assistant',profile:'Your progress at a glance',lesson:'Lesson'};
- document.getElementById('pageHeading').textContent=names[page]||'Oo Yi Thaw Education';
- window.scrollTo({top:0,behavior:'smooth'});
- if(page==='quiz'&&!document.getElementById('quizQuestion').textContent)startQuiz();
-}
-document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>navigate(b.dataset.page)));
-
 function subjectCard(s){
- let count=lessons.filter(l=>l.s===s.id).length;
- let done=lessons.filter(l=>l.s===s.id&&data.completed.includes(l.id)).length;
- let pct=count?done/count*100:0;
- return `<article class="subject" onclick="filterSubject('${s.id}')"><div class="subject-icon" style="background:${s.color}20;color:${s.color}">${s.icon}</div><h4>${s.name} <span style="color:var(--muted);font-weight:400;font-size:10px">${s.my}</span></h4><p>${s.desc}</p><div class="progress"><span style="width:${pct}%"></span></div><p style="margin-top:7px">${done}/${count} lessons completed</p></article>`;
+ return `<button class="subject" onclick="openSubject('${s.id}')">
+ <div class="subject-icon">${s.icon}</div><h4>${s.name}</h4><p>${s.desc}</p>
+ <div class="progress"><span style="width:0%"></span></div></button>`;
 }
 function renderSubjects(){
- document.getElementById('homeSubjects').innerHTML=subjects.slice(0,3).map(subjectCard).join('');
- document.getElementById('allSubjects').innerHTML=subjects.map(subjectCard).join('');
- let sel=document.getElementById('subjectFilter');
- sel.innerHTML='<option value="all">All subjects</option>'+subjects.map(s=>`<option value="${s.id}">${s.name}</option>`).join('');
+ const query=(document.getElementById("subjectSearch")?.value||"").toLowerCase();
+ const filtered=subjects.filter(s=>(s.name+" "+s.desc).toLowerCase().includes(query));
+ document.getElementById("homeSubjects").innerHTML=subjects.map(subjectCard).join("");
+ document.getElementById("allSubjects").innerHTML=filtered.length?filtered.map(subjectCard).join(""):"<p>No subjects found.</p>";
 }
-function filterSubject(id){
- navigate('lessons');
- document.getElementById('subjectFilter').value=id;
- renderLessons();
-}
-function renderLessons(){
- let s=document.getElementById('subjectFilter').value;
- let term=document.getElementById('lessonSearch').value.toLowerCase();
- let arr=lessons.filter(l=>(s==='all'||l.s===s)&&(l.title.toLowerCase().includes(term)||l.desc.toLowerCase().includes(term)));
- document.getElementById('lessonGrid').innerHTML=arr.length?arr.map(l=>{
-  let sub=subjects.find(x=>x.id===l.s);
-  return `<article class="lesson-card"><div class="meta">${sub.icon} ${sub.name} · ${l.time}</div><h4>${l.title}</h4><p>${l.desc}</p><button class="btn ${data.completed.includes(l.id)?'ghost':''}" onclick="openLesson('${l.id}')">${data.completed.includes(l.id)?'Review lesson':'Start lesson'} →</button></article>`;
- }).join(''):'<div class="empty">No lessons found. Try another search.</div>';
-}
-function searchLessons(){
- let v=document.getElementById('globalSearch').value.trim();
- navigate('lessons');
- document.getElementById('lessonSearch').value=v;
- renderLessons();
-}
-function openLesson(id){
- currentLesson=lessons.find(l=>l.id===id);
- if(!currentLesson)return;
- let s=subjects.find(x=>x.id===currentLesson.s);
- document.getElementById('lessonSubject').textContent=s.icon+' '+s.name+' · '+currentLesson.time;
- document.getElementById('lessonTitle').textContent=currentLesson.title;
- document.getElementById('lessonBody').innerHTML=currentLesson.body;
- document.getElementById('completeLessonBtn').textContent=data.completed.includes(id)?'Completed ✓':'Mark as completed ✓';
- document.getElementById('completeLessonBtn').disabled=data.completed.includes(id);
- navigate('lesson');
-}
-function completeCurrentLesson(){
- if(!currentLesson||data.completed.includes(currentLesson.id))return;
- data.completed.push(currentLesson.id);
- saveData();
- document.getElementById('completeLessonBtn').textContent='Completed ✓';
- document.getElementById('completeLessonBtn').disabled=true;
- renderSubjects();renderLessons();renderHome();
- toast('Lesson completed. Great work!');
+function openSubject(id){
+ const s=subjects.find(x=>x.id===id);
+ if(!s)return;
+ document.getElementById("detailTitle").textContent=s.icon+" "+s.name;
+ document.getElementById("detailDescription").textContent=s.desc;
+ document.getElementById("lessonList").innerHTML=s.lessons.map((lesson,i)=>`
+ <div class="lesson-card"><h3>${i+1}. ${lesson}</h3>
+ <p>ဒီသင္ခန္းစာကို ေလ့လာရန္ ေ႐ြးခ်ယ္ပါ။</p>
+ <button class="btn secondary" style="margin-top:12px" onclick="showToast('ဒီသင္ခန္းစာအေၾကာင္းအရာကို ေနာက္ပိုင္းတြင္ ထည့္သြင္းေပးမည္။')">Open Lesson</button></div>`).join("");
+ showPage("subjectDetail");
 }
 
-/* QUIZ */
+const quizQuestions=[
+ {q:"What is the plural of 'child'?",a:["Childs","Children","Childes","Childrens"],correct:1},
+ {q:"What is HO commonly known as?",a:["Oxygen","Hydrogen","Water","Salt"],correct:2},
+ {q:"What is 12  8?",a:["86","96","108","88"],correct:1},
+ {q:"Which planet is known as the Red Planet?",a:["Earth","Venus","Mars","Jupiter"],correct:2},
+ {q:"Which part of a plant absorbs water?",a:["Flower","Leaf","Root","Fruit"],correct:2}
+];
+let quizIndex=0,score=0,quizStarted=false;
 function startQuiz(){
- qIndex=0;qScore=0;qAnswered=false;
- document.getElementById('quizMain').innerHTML=`<div class="eyebrow">QUICK PRACTICE</div><h3 id="quizProgress">Question 1 of 5</h3><div class="progress"><span id="quizBar" style="width:20%"></span></div><div class="quiz-question" id="quizQuestion"></div><div id="quizOptions"></div><div class="feedback" id="quizFeedback"></div><button class="btn" id="quizNext" onclick="nextQuestion()" disabled>Next question →</button>`;
+ quizIndex=0;score=0;quizStarted=true;
+ document.getElementById("quizCount").textContent="01";
  showQuestion();
 }
 function showQuestion(){
- let q=questions[qIndex];
- document.getElementById('quizProgress').textContent=`Question ${qIndex+1} of ${questions.length}`;
- document.getElementById('quizBar').style.width=((qIndex+1)/questions.length*100)+'%';
- document.getElementById('quizQuestion').textContent=q.q;
- document.getElementById('quizOptions').innerHTML=q.o.map((o,i)=>`<button class="option" onclick="answerQuestion(${i})">${String.fromCharCode(65+i)}. ${o}</button>`).join('');
- document.getElementById('quizFeedback').textContent='';
- document.getElementById('quizNext').disabled=true;
- document.getElementById('quizNext').textContent=qIndex===questions.length-1?'See results':'Next question →';
- document.getElementById('quizSideText').textContent=`Question ${qIndex+1} of ${questions.length}`;
- document.getElementById('quizSideBar').style.width=(qIndex/questions.length*100)+'%';
+ const q=quizQuestions[quizIndex];
+ document.getElementById("question").textContent=`Question ${quizIndex+1}/${quizQuestions.length}: ${q.q}`;
+ document.getElementById("quizFeedback").textContent="";
+ document.getElementById("answers").innerHTML=q.a.map((a,i)=>`<button class="option" onclick="answerQuiz(${i})">${String.fromCharCode(65+i)}. ${a}</button>`).join("");
+ document.getElementById("nextQuiz").style.display="none";
 }
-function answerQuestion(i){
- if(qAnswered)return;
- qAnswered=true;
- let q=questions[qIndex];
- document.querySelectorAll('.option').forEach((b,j)=>{
-  b.disabled=true;
-  if(j===q.a)b.classList.add('correct');
-  if(j===i&&i!==q.a)b.classList.add('wrong');
- });
- if(i===q.a){qScore++;document.getElementById('quizFeedback').textContent='✓ Correct! '+q.e}
- else document.getElementById('quizFeedback').textContent='Not quite. '+q.e;
- document.getElementById('quizNext').disabled=false;
+function answerQuiz(i){
+ const q=quizQuestions[quizIndex];
+ const buttons=document.querySelectorAll("#answers .option");
+ buttons.forEach((b,j)=>{b.disabled=true;if(j===q.correct)b.classList.add("correct");else if(j===i)b.classList.add("wrong")});
+ if(i===q.correct){score++;document.getElementById("quizFeedback").textContent="Correct! ေကာင္းပါတယ္။";}
+ else document.getElementById("quizFeedback").textContent="အေျဖမွန္ကို အစိမ္းေရာင္နဲ႕ ျပထားပါတယ္။";
+ const next=document.getElementById("nextQuiz");
+ next.style.display="inline-block";next.textContent=quizIndex===quizQuestions.length-1?"See Result":"Next Question";
 }
-function nextQuestion(){
- if(!qAnswered)return;
- if(qIndex<questions.length-1){qIndex++;qAnswered=false;showQuestion()}
+document.getElementById("nextQuiz").addEventListener("click",()=>{
+ if(!quizStarted){startQuiz();return}
+ if(quizIndex<quizQuestions.length-1){quizIndex++;showQuestion()}
  else{
-  let pct=Math.round(qScore/questions.length*100);
-  data.quizzes.push({date:new Date().toISOString(),score:qScore,total:questions.length,pct});
-  data.best=Math.max(data.best,pct);
-  saveData();
-  document.getElementById('quizMain').innerHTML=`<div style="text-align:center;padding:25px 5px"><div style="font-size:42px">🏆</div><div class="eyebrow">QUIZ COMPLETED</div><h2 style="font-size:42px;margin:12px">${pct}%</h2><h3>You scored ${qScore} out of ${questions.length}</h3><p style="color:var(--muted);font-size:12px">${pct>=80?'Excellent work! Keep it up.':pct>=60?'Good effort. Review and try again!':'Keep practicing. Every attempt helps you improve.'}</p><button class="btn" onclick="startQuiz()">Try again ↻</button></div>`;
-  document.getElementById('quizSideText').textContent='Completed · '+pct+'%';
-  document.getElementById('quizSideBar').style.width='100%';
-  toast('Quiz result saved!');
+ document.getElementById("question").textContent=`Quiz Completed! Your score: ${score}/${quizQuestions.length}`;
+ document.getElementById("answers").innerHTML="";
+ document.getElementById("quizFeedback").textContent="ႀကိဳးစားမႈအတြက္ ေက်းဇူးတင္ပါတယ္။";
+ document.getElementById("nextQuiz").textContent="Try Again";
+ quizStarted=false;
+ document.getElementById("nextQuiz").onclick=()=>{document.getElementById("nextQuiz").onclick=null;startQuiz()};
  }
-}
+});
 
-/* NOTES */
-function saveNote(){
- let title=document.getElementById('noteTitle').value.trim();
- let content=document.getElementById('noteContent').value.trim();
- if(!title||!content){toast('Please enter a title and note.');return}
- data.notes.unshift({id:Date.now(),title,content,updated:new Date().toISOString()});
- saveData();
- document.getElementById('noteTitle').value='';
- document.getElementById('noteContent').value='';
- renderNotes();toast('Note saved!');
+function getNotes(){
+ try{return JSON.parse(localStorage.getItem("ooyithaw_notes")||"[]")}catch(e){return []}
 }
 function renderNotes(){
- let term=(document.getElementById('noteSearch')?.value||'').toLowerCase();
- let arr=data.notes.filter(n=>(n.title+' '+n.content).toLowerCase().includes(term));
- document.getElementById('noteList').innerHTML=arr.length?arr.map(n=>`<article class="note-item" onclick="viewNote(${n.id})"><b>${escapeHTML(n.title)}</b><small>${new Date(n.updated).toLocaleDateString()}</small><button class="text-btn" style="float:right" onclick="event.stopPropagation();deleteNote(${n.id})">Delete</button></article>`).join(''):'<div class="empty">No notes yet. Create your first note.</div>';
+ const notes=getNotes();
+ document.getElementById("noteCount").textContent=String(notes.length).padStart(2,"0");
+ document.getElementById("notesList").innerHTML=notes.length?notes.map((n,i)=>`
+ <div class="lesson-card"><h3>${escapeHTML(n.title)}</h3><p>${escapeHTML(n.content).replace(/\n/g,"<br>")}</p>
+ <button class="btn secondary" style="margin-top:12px" onclick="deleteNote(${i})">Delete</button></div>`).join(""):"<p style='color:var(--muted)'>No notes saved yet.</p>";
 }
-function viewNote(id){
- let n=data.notes.find(x=>x.id===id);
- if(n){
-  document.getElementById('noteTitle').value=n.title;
-  document.getElementById('noteContent').value=n.content;
-  toast('Note loaded. Saving will create a new note.');
- }
+function escapeHTML(str){
+ return String(str).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 }
-function deleteNote(id){
- if(!confirm('Delete this note?'))return;
- data.notes=data.notes.filter(n=>n.id!==id);
- saveData();renderNotes();toast('Note deleted.');
-}
-function escapeHTML(s){
- return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-}
-
-/* AI TUTOR DEMO */
-function sendChat(e){
- e.preventDefault();
- let input=document.getElementById('chatInput'),v=input.value.trim();
- if(!v)return;
- let box=document.getElementById('chatMessages');
- box.innerHTML+=`<div class="bubble user">${escapeHTML(v)}</div><div class="bubble">ဒီ Tutor က လက်ရှိ Demo mode ဖြစ်ပါတယ်။ မေးခွန်းကို Notes ထဲမှာ သိမ်းထားပြီး သင်ခန်းစာကို Learning Center မှာ ရှာဖွေလေ့လာနိုင်ပါတယ်။ တကယ့် AI အဖြေများအတွက် လုံခြုံသော server-side AI ချိတ်ဆက်မှု လိုအပ်ပါတယ်။</div>`;
- input.value='';box.scrollTop=box.scrollHeight;
-}
-
-/* PROGRESS & SETTINGS */
-function updateStats(){
- let l=data.completed.length,q=data.quizzes.length,n=data.notes.length;
- ['statLessons','profileLessons'].forEach(id=>document.getElementById(id).textContent=l);
- ['statQuizzes','profileQuizzes'].forEach(id=>document.getElementById(id).textContent=q);
- ['statNotes','profileNotes'].forEach(id=>document.getElementById(id).textContent=n);
- document.getElementById('profileBest').textContent=(data.best||0)+'%';
- renderProgress();
-}
-function renderProgress(){
- document.getElementById('subjectProgress').innerHTML=subjects.map(s=>{
-  let total=lessons.filter(l=>l.s===s.id).length;
-  let done=lessons.filter(l=>l.s===s.id&&data.completed.includes(l.id)).length;
-  let pct=total?Math.round(done/total*100):0;
-  return `<div style="margin:14px 0"><div style="display:flex;justify-content:space-between;font-size:11px"><b>${s.icon} ${s.name}</b><span>${pct}%</span></div><div class="progress"><span style="width:${pct}%"></span></div></div>`;
- }).join('');
-}
-function renderHome(){
- document.getElementById('continueList').innerHTML=lessons.slice(0,4).map(l=>`<div class="lesson-row"><div class="lesson-icon">${subjects.find(s=>s.id===l.s).icon}</div><div><b>${l.title}</b><small>${subjects.find(s=>s.id===l.s).name} · ${l.time}</small></div>${data.completed.includes(l.id)?'<span class="pill">Done</span>':`<button class="text-btn" onclick="openLesson('${l.id}')">Open →</button>`}</div>`).join('');
- document.getElementById('streakDays').textContent=data.completed.length?'Learning active':'Start today';
+document.getElementById("saveNote").addEventListener("click",()=>{
+ const title=document.getElementById("noteTitle").value.trim();
+ const content=document.getElementById("noteContent").value.trim();
+ if(!title||!content){showToast("Title နဲ႕ Note ကို ျဖည့္ေပးပါ။");return}
+ const notes=getNotes();notes.unshift({title,content});
+ localStorage.setItem("ooyithaw_notes",JSON.stringify(notes));
+ document.getElementById("noteTitle").value="";
+ document.getElementById("noteContent").value="";
+ renderNotes();showToast("Note saved successfully!");
+});
+function deleteNote(i){
+ const notes=getNotes();notes.splice(i,1);
+ localStorage.setItem("ooyithaw_notes",JSON.stringify(notes));
+ renderNotes();showToast("Note deleted.");
 }
 function toggleTheme(){
- data.theme=data.theme==='light'?'dark':'light';
- document.body.classList.toggle('light',data.theme==='light');
- saveData();toast(data.theme==='light'?'Light mode enabled':'Dark mode enabled');
+ document.body.classList.toggle("light");
+ localStorage.setItem("ooyithaw_theme",document.body.classList.contains("light")?"light":"dark");
 }
-function exportData(){
- let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
- let url=URL.createObjectURL(blob),a=document.createElement('a');
- a.href=url;a.download='oo-yi-thaw-learning-backup.json';a.click();
- URL.revokeObjectURL(url);toast('Backup exported.');
-}
-function importData(e){
- let f=e.target.files[0];if(!f)return;
- let r=new FileReader();
- r.onload=()=>{
-  try{
-   let x=JSON.parse(r.result);
-   if(!Array.isArray(x.completed)||!Array.isArray(x.notes)||!Array.isArray(x.quizzes))throw Error();
-   data={...data,...x};saveData();renderAll();toast('Backup imported!');
-  }catch(err){toast('Invalid backup file.')}
-  e.target.value='';
- };
- r.readAsText(f);
-}
-function renderAll(){
- renderSubjects();renderLessons();renderNotes();renderHome();updateStats();
- document.body.classList.toggle('light',data.theme==='light');
-}
-function init(){
- document.getElementById('todayLabel').textContent=new Date().toLocaleDateString(undefined,{weekday:'long',month:'long',day:'numeric'}).toUpperCase();
- renderAll();startQuiz();
-}
-init();
+document.getElementById("themeBtn").addEventListener("click",toggleTheme);
+document.getElementById("topTheme").addEventListener("click",toggleTheme);
+document.querySelectorAll("[data-page]").forEach(btn=>btn.addEventListener("click",()=>showPage(btn.dataset.page)));
+if(localStorage.getItem("ooyithaw_theme")==="light")document.body.classList.add("light");
+renderSubjects();
+renderNotes();
 </script>
 </body>
 </html>
